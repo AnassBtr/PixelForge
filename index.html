@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>PixelForge</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <div class="brand"><span aria-hidden="true" class="mark">◩</span>PixelForge</div>
+        <div class="row">
+          <label class="button"
+            >Open image<input
+              class="fill"
+              id="upload"
+              type="file"
+              accept="image/png,image/jpeg,image/webp" /></label
+          ><button class="primary" id="download">Export PNG ↓</button>
+        </div>
+      </header>
+      <div class="grid">
+        <div class="stack">
+          <div class="spread">
+            <h2 id="name">Dusk · sample</h2>
+            <small id="size"></small>
+          </div>
+          <div class="stage"><canvas id="canvas"></canvas></div>
+          <div class="spread">
+            <div class="row">
+              <button id="rotate">↻ Rotate</button><button id="flip">⇆ Mirror</button>
+            </div>
+            <button id="undo">Undo</button>
+          </div>
+        </div>
+        <section class="stack">
+          <div class="spread">
+            <h2>Adjust</h2>
+            <button id="reset">Reset</button>
+          </div>
+          <label class="spread"
+            >Center crop<select id="crop">
+              <option value="0">Original</option>
+              <option value="1">Square</option>
+              <option value="1.77777778">16 × 9</option>
+              <option value="0.8">4 × 5</option>
+            </select></label
+          >
+          <div id="ranges" class="stack"></div>
+          <output id="status">Everything stays on this device.</output>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
