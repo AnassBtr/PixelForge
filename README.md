@@ -1,5 +1,7 @@
 # PixelForge
 
+[Open the live demo](https://anassbtr.github.io/PixelForge/)
+
 Edit images offline with live color controls, crop presets, rotation, mirroring, undo and full-resolution PNG export.
 
 ![PixelForge preview](preview.png)
